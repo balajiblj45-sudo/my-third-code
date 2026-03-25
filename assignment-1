@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Workshop Registration</title>
+</head>
+<body>
+
+  <!-- Event Title and Description -->
+  <h1>Web Development Workshop</h1>
+  <p>This workshop introduces students to the basics of HTML, CSS, and JavaScript for building interactive web pages.</p>
+
+  <!-- Event Information Section -->
+  <h2>Event Information</h2>
+  <ul>
+    <li><strong>Date:</strong> April 10, 2026</li>
+    <li><strong>Time:</strong> 10:00 AM – 4:00 PM</li>
+    <li><strong>Venue:</strong> College Auditorium</li>
+    <li><strong>Organizer:</strong> Computer Science Department</li>
+  </ul>
+
+  <!-- Registration Form -->
+  <h2>Registration Form</h2>
+  <form>
+
+    <!-- Personal Information -->
+    <fieldset>
+      <legend>Personal Information</legend>
+      <label for="name">Name:</label>
+      <input type="text" id="name" name="name" required><br><br>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required><br><br>
+
+      <label for="phone">Phone Number:</label>
+      <input type="tel" id="phone" name="phone" required><br><br>
+
+      <label for="dob">Date of Birth:</label>
+      <input type="date" id="dob" name="dob"><br><br>
+
+      Gender:
+      <input type="radio" id="male" name="gender" value="Male">
+      <label for="male">Male</label>
+      <input type="radio" id="female" name="gender" value="Female">
+      <label for="female">Female</label>
+      <input type="radio" id="other" name="gender" value="Other">
+      <label for="other">Other</label>
+    </fieldset>
+
+    <!-- Event Selection -->
+    <fieldset>
+      <legend>Event Selection</legend>
+      <label for="event">Choose Event:</label>
+      <select id="event" name="event">
+        <option value="workshop">Web Development Workshop</option>
+        <option value="seminar">AI Seminar</option>
+        <option value="program">College Program</option>
+      </select><br><br>
+
+      Mode of Participation:
+      <input type="radio" id="online" name="mode" value="Online">
+      <label for="online">Online</label>
+      <input type="radio" id="offline" name="mode" value="Offline">
+      <label for="offline">Offline</label>
+    </fieldset>
+
+    <!-- Additional Details -->
+    <fieldset>
+      <legend>Additional Details</legend>
+      <label for="college">College / Company Name:</label>
+      <input type="text" id="college" name="college"><br><br>
+
+      <label for="idproof">Upload ID Proof:</label>
+      <input type="file" id="idproof" name="idproof"><br><br>
+
+      <label for="comments">Comments / Expectations:</label><br>
+      <textarea id="comments" name="comments" rows="4" cols="40"></textarea>
+    </fieldset>
+
+    <!-- Form Controls -->
+    <br>
+    <input type="submit" value="Submit">
+    <input type="reset" value="Reset">
+
+  </form>
+
+</body>
+</html>
